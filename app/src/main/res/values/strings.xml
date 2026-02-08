@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PushUpLock</string>
+    <string name="accessibility_service_label">PushUpLock Blocker</string>
+    <string name="accessibility_service_description">Blocks distracting apps until you do pushups.</string>
+</resources>

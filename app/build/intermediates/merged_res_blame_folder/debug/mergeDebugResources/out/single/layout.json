@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\patel\\.gradle\\daemon\\9.1.0\\com.example.pushuplock.app-mergeDebugResources-3:\\layout\\overlay_lock.xml",
+        "source": "C:\\Users\\patel\\.gradle\\daemon\\9.1.0\\com.example.pushuplock.app-main-6:\\layout\\overlay_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\patel\\.gradle\\daemon\\9.1.0\\com.example.pushuplock.app-mergeDebugResources-3:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\patel\\.gradle\\daemon\\9.1.0\\com.example.pushuplock.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.pushuplock.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.example.pushuplock.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\patel\\.gradle\\daemon\\9.1.0\\com.example.pushuplock.app-mergeDebugResources-3:\\layout\\activity_app_selection.xml",
+        "source": "C:\\Users\\patel\\.gradle\\daemon\\9.1.0\\com.example.pushuplock.app-main-6:\\layout\\activity_app_selection.xml"
+    },
+    {
+        "merged": "C:\\Users\\patel\\.gradle\\daemon\\9.1.0\\com.example.pushuplock.app-mergeDebugResources-3:\\layout\\item_app_selection.xml",
+        "source": "C:\\Users\\patel\\.gradle\\daemon\\9.1.0\\com.example.pushuplock.app-main-6:\\layout\\item_app_selection.xml"
+    }
+]

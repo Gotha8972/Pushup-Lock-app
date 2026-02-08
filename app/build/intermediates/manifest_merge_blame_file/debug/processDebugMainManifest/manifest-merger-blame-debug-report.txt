@@ -1,0 +1,235 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.pushuplock"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.CAMERA" />
+11-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:5:5-65
+11-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:5:22-62
+12    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+12-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:6:5-77
+12-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:6:22-74
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+13-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:7:5-89
+13-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:7:22-86
+14    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+14-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:8:5-78
+14-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:8:22-75
+15    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+15-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:9:5-10:53
+15-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:9:22-74
+16
+17    <uses-feature android:name="android.hardware.camera.any" />
+17-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:12:5-64
+17-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:12:19-61
+18
+19    <permission
+19-->[androidx.core:core:1.12.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\f3b5d5de073e84658f5b345152a43925\workspace\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+20        android:name="com.example.pushuplock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+20-->[androidx.core:core:1.12.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\f3b5d5de073e84658f5b345152a43925\workspace\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+21        android:protectionLevel="signature" />
+21-->[androidx.core:core:1.12.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\f3b5d5de073e84658f5b345152a43925\workspace\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+22
+23    <uses-permission android:name="com.example.pushuplock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" /> <!-- Although the *SdkVersion is captured in gradle build files, this is required for non gradle builds -->
+23-->[androidx.core:core:1.12.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\f3b5d5de073e84658f5b345152a43925\workspace\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+23-->[androidx.core:core:1.12.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\f3b5d5de073e84658f5b345152a43925\workspace\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+24    <!-- <uses-sdk android:minSdkVersion="14"/> -->
+25    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+25-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\8e1e59f35346c3258d556b476d7f7f01\workspace\transformed\jetified-transport-backend-cct-3.1.0\AndroidManifest.xml:25:5-79
+25-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\8e1e59f35346c3258d556b476d7f7f01\workspace\transformed\jetified-transport-backend-cct-3.1.0\AndroidManifest.xml:25:22-76
+26    <uses-permission android:name="android.permission.INTERNET" />
+26-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\8e1e59f35346c3258d556b476d7f7f01\workspace\transformed\jetified-transport-backend-cct-3.1.0\AndroidManifest.xml:26:5-67
+26-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\8e1e59f35346c3258d556b476d7f7f01\workspace\transformed\jetified-transport-backend-cct-3.1.0\AndroidManifest.xml:26:22-64
+27
+28    <application
+28-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:14:5-49:19
+29        android:allowBackup="true"
+29-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:15:9-35
+30        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+30-->[androidx.core:core:1.12.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\f3b5d5de073e84658f5b345152a43925\workspace\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+31        android:dataExtractionRules="@xml/data_extraction_rules"
+31-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:16:9-65
+32        android:debuggable="true"
+33        android:extractNativeLibs="true"
+34        android:fullBackupContent="@xml/backup_rules"
+34-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:17:9-54
+35        android:icon="@mipmap/ic_launcher"
+35-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:18:9-43
+36        android:label="@string/app_name"
+36-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:19:9-41
+37        android:roundIcon="@mipmap/ic_launcher_round"
+37-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:20:9-54
+38        android:supportsRtl="true"
+38-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:21:9-35
+39        android:testOnly="true"
+40        android:theme="@style/Theme.PushUpLock" >
+40-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:22:9-48
+41        <activity
+41-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:25:9-32:20
+42            android:name="com.example.pushuplock.ui.MainActivity"
+42-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:26:13-44
+43            android:exported="true" >
+43-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:27:13-36
+44            <intent-filter>
+44-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:28:13-31:29
+45                <action android:name="android.intent.action.MAIN" />
+45-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:29:17-69
+45-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:29:25-66
+46
+47                <category android:name="android.intent.category.LAUNCHER" />
+47-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:30:17-77
+47-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:30:27-74
+48            </intent-filter>
+49        </activity>
+50        <activity android:name="com.example.pushuplock.ui.AppSelectionActivity" />
+50-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:34:9-61
+50-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:34:19-58
+51
+52        <service
+52-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:36:9-47:19
+53            android:name="com.example.pushuplock.accessibility.AppBlockService"
+53-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:37:13-58
+54            android:exported="true"
+54-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:40:13-36
+55            android:label="@string/accessibility_service_label"
+55-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:38:13-64
+56            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+56-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:39:13-79
+57            <intent-filter>
+57-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:41:13-43:29
+58                <action android:name="android.accessibilityservice.AccessibilityService" />
+58-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:42:17-92
+58-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:42:25-89
+59            </intent-filter>
+60
+61            <meta-data
+61-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:44:13-46:72
+62                android:name="android.accessibilityservice"
+62-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:45:17-60
+63                android:resource="@xml/accessibility_service_config" />
+63-->C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:46:17-69
+64        </service>
+65
+66        <!--
+67        Service for holding metadata. Cannot be instantiated.
+68        Metadata will be merged from other manifests.
+69        -->
+70        <service
+70-->[androidx.camera:camera-core:1.5.3] C:\Users\patel\.gradle\caches\9.1.0\transforms\e6ffad76f58b8746bf68e06d357a6ede\workspace\transformed\jetified-camera-core-1.5.3\AndroidManifest.xml:29:9-33:78
+71            android:name="androidx.camera.core.impl.MetadataHolderService"
+71-->[androidx.camera:camera-core:1.5.3] C:\Users\patel\.gradle\caches\9.1.0\transforms\e6ffad76f58b8746bf68e06d357a6ede\workspace\transformed\jetified-camera-core-1.5.3\AndroidManifest.xml:30:13-75
+72            android:enabled="false"
+72-->[androidx.camera:camera-core:1.5.3] C:\Users\patel\.gradle\caches\9.1.0\transforms\e6ffad76f58b8746bf68e06d357a6ede\workspace\transformed\jetified-camera-core-1.5.3\AndroidManifest.xml:31:13-36
+73            android:exported="false" >
+73-->[androidx.camera:camera-core:1.5.3] C:\Users\patel\.gradle\caches\9.1.0\transforms\e6ffad76f58b8746bf68e06d357a6ede\workspace\transformed\jetified-camera-core-1.5.3\AndroidManifest.xml:32:13-37
+74            <meta-data
+74-->[androidx.camera:camera-camera2:1.5.3] C:\Users\patel\.gradle\caches\9.1.0\transforms\e936d8789e79e9e592ca98a664cf58e8\workspace\transformed\jetified-camera-camera2-1.5.3\AndroidManifest.xml:30:13-32:89
+75                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+75-->[androidx.camera:camera-camera2:1.5.3] C:\Users\patel\.gradle\caches\9.1.0\transforms\e936d8789e79e9e592ca98a664cf58e8\workspace\transformed\jetified-camera-camera2-1.5.3\AndroidManifest.xml:31:17-103
+76                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+76-->[androidx.camera:camera-camera2:1.5.3] C:\Users\patel\.gradle\caches\9.1.0\transforms\e936d8789e79e9e592ca98a664cf58e8\workspace\transformed\jetified-camera-camera2-1.5.3\AndroidManifest.xml:32:17-86
+77        </service>
+78
+79        <provider
+79-->[androidx.emoji2:emoji2:1.2.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\6197a057fd3f6b10ac2a324756278ed6\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+80            android:name="androidx.startup.InitializationProvider"
+80-->[androidx.emoji2:emoji2:1.2.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\6197a057fd3f6b10ac2a324756278ed6\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+81            android:authorities="com.example.pushuplock.androidx-startup"
+81-->[androidx.emoji2:emoji2:1.2.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\6197a057fd3f6b10ac2a324756278ed6\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+82            android:exported="false" >
+82-->[androidx.emoji2:emoji2:1.2.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\6197a057fd3f6b10ac2a324756278ed6\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+83            <meta-data
+83-->[androidx.emoji2:emoji2:1.2.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\6197a057fd3f6b10ac2a324756278ed6\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+84                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+84-->[androidx.emoji2:emoji2:1.2.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\6197a057fd3f6b10ac2a324756278ed6\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+85                android:value="androidx.startup" />
+85-->[androidx.emoji2:emoji2:1.2.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\6197a057fd3f6b10ac2a324756278ed6\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+86            <meta-data
+86-->[androidx.lifecycle:lifecycle-process:2.8.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\9ac732fb4de22333d2ffa1a420ad10ed\workspace\transformed\jetified-lifecycle-process-2.8.0\AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+87-->[androidx.lifecycle:lifecycle-process:2.8.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\9ac732fb4de22333d2ffa1a420ad10ed\workspace\transformed\jetified-lifecycle-process-2.8.0\AndroidManifest.xml:30:17-78
+88                android:value="androidx.startup" />
+88-->[androidx.lifecycle:lifecycle-process:2.8.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\9ac732fb4de22333d2ffa1a420ad10ed\workspace\transformed\jetified-lifecycle-process-2.8.0\AndroidManifest.xml:31:17-49
+89            <meta-data
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+91                android:value="androidx.startup" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+92        </provider>
+93
+94        <receiver
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+95            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+96            android:directBootAware="false"
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+97            android:enabled="true"
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+98            android:exported="true"
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+99            android:permission="android.permission.DUMP" >
+99-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+101                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+102            </intent-filter>
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+104                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+105            </intent-filter>
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+107                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+107-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+107-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+108            </intent-filter>
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+110                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\patel\.gradle\caches\9.1.0\transforms\e00c0f6e71bd1e4b28b431134504b474\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+111            </intent-filter>
+112        </receiver>
+113
+114        <service
+114-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\8e1e59f35346c3258d556b476d7f7f01\workspace\transformed\jetified-transport-backend-cct-3.1.0\AndroidManifest.xml:29:9-35:19
+115            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+115-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\8e1e59f35346c3258d556b476d7f7f01\workspace\transformed\jetified-transport-backend-cct-3.1.0\AndroidManifest.xml:30:13-103
+116            android:exported="false" >
+116-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\8e1e59f35346c3258d556b476d7f7f01\workspace\transformed\jetified-transport-backend-cct-3.1.0\AndroidManifest.xml:31:13-37
+117            <meta-data
+117-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\8e1e59f35346c3258d556b476d7f7f01\workspace\transformed\jetified-transport-backend-cct-3.1.0\AndroidManifest.xml:32:13-34:39
+118                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+118-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\8e1e59f35346c3258d556b476d7f7f01\workspace\transformed\jetified-transport-backend-cct-3.1.0\AndroidManifest.xml:33:17-94
+119                android:value="cct" />
+119-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\8e1e59f35346c3258d556b476d7f7f01\workspace\transformed\jetified-transport-backend-cct-3.1.0\AndroidManifest.xml:34:17-36
+120        </service>
+121        <service
+121-->[com.google.android.datatransport:transport-runtime:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\31fff836a5bd188e8f450c1fedf2d2c6\workspace\transformed\jetified-transport-runtime-3.1.0\AndroidManifest.xml:26:9-30:19
+122            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+122-->[com.google.android.datatransport:transport-runtime:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\31fff836a5bd188e8f450c1fedf2d2c6\workspace\transformed\jetified-transport-runtime-3.1.0\AndroidManifest.xml:27:13-117
+123            android:exported="false"
+123-->[com.google.android.datatransport:transport-runtime:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\31fff836a5bd188e8f450c1fedf2d2c6\workspace\transformed\jetified-transport-runtime-3.1.0\AndroidManifest.xml:28:13-37
+124            android:permission="android.permission.BIND_JOB_SERVICE" >
+124-->[com.google.android.datatransport:transport-runtime:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\31fff836a5bd188e8f450c1fedf2d2c6\workspace\transformed\jetified-transport-runtime-3.1.0\AndroidManifest.xml:29:13-69
+125        </service>
+126
+127        <receiver
+127-->[com.google.android.datatransport:transport-runtime:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\31fff836a5bd188e8f450c1fedf2d2c6\workspace\transformed\jetified-transport-runtime-3.1.0\AndroidManifest.xml:32:9-34:40
+128            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+128-->[com.google.android.datatransport:transport-runtime:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\31fff836a5bd188e8f450c1fedf2d2c6\workspace\transformed\jetified-transport-runtime-3.1.0\AndroidManifest.xml:33:13-132
+129            android:exported="false" />
+129-->[com.google.android.datatransport:transport-runtime:3.1.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\31fff836a5bd188e8f450c1fedf2d2c6\workspace\transformed\jetified-transport-runtime-3.1.0\AndroidManifest.xml:34:13-37
+130    </application>
+131
+132</manifest>
