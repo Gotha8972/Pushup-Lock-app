@@ -4,6 +4,7 @@ import android.Manifest
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
+import android.os.Build
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -23,6 +24,7 @@ import com.example.pushuplock.camera.CameraManager
 import com.example.pushuplock.data.SharedPreferencesManager
 import com.example.pushuplock.logic.PushUpCounter
 import com.example.pushuplock.pose.PoseAnalyzer
+import com.example.pushuplock.service.PushUpService
 import com.google.android.material.card.MaterialCardView
 import java.util.Locale
 
@@ -111,6 +113,11 @@ class MainActivity : AppCompatActivity() {
             stopChallenge()
         }
         
+        // Observe the count from the service. 
+        PushUpService.pushUpCount.observe(this) { count ->
+            textCount.text = "Session: $count"
+        }
+
         handler.post(updateTimeRunnable)
     }
 
@@ -148,21 +155,27 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun startChallenge() {
+        // Start the service
+        val serviceIntent = Intent(this, PushUpService::class.java)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            startForegroundService(serviceIntent)
+        } else {
+            startService(serviceIntent)
+        }
+
         btnStartChallenge.visibility = View.GONE
         btnStopChallenge.visibility = View.VISIBLE
         textCount.visibility = View.VISIBLE
         cameraCard.visibility = View.VISIBLE
         radioGroupDifficulty.isEnabled = false
         
-        var sessionPushups = 0
+        PushUpService.pushUpCount.value = 0
         textCount.text = "Session: 0"
 
         pushUpCounter = PushUpCounter { count ->
-            sessionPushups += count
+            val current = PushUpService.pushUpCount.value ?: 0
+            PushUpService.pushUpCount.postValue(current + count)
             prefsManager.addUnlockTime(count)
-            runOnUiThread {
-                textCount.text = "Session: $sessionPushups"
-            }
         }
 
         val poseAnalyzer = PoseAnalyzer(this, pushUpCounter!!)
@@ -174,6 +187,9 @@ class MainActivity : AppCompatActivity() {
         cameraManager?.stopCamera()
         cameraManager = null
         
+        // Stop the service
+        stopService(Intent(this, PushUpService::class.java))
+
         btnStartChallenge.visibility = View.VISIBLE
         btnStopChallenge.visibility = View.GONE
         textCount.visibility = View.GONE
@@ -187,6 +203,22 @@ class MainActivity : AppCompatActivity() {
         super.onResume()
         checkAllPermissions()
         updateUnlockStatus()
+        
+        // Restore UI state if service is running
+        if (PushUpService.isServiceRunning.value == true) {
+            btnStartChallenge.visibility = View.GONE
+            btnStopChallenge.visibility = View.VISIBLE
+            textCount.visibility = View.VISIBLE
+            cameraCard.visibility = View.VISIBLE
+            radioGroupDifficulty.isEnabled = false
+            
+            // Re-initialize camera if needed
+            if (cameraManager == null) {
+                // This is a simplified restoration. In a real app, 
+                // you might want to keep the camera session alive in the service.
+                startChallenge() 
+            }
+        }
     }
 
     override fun onDestroy() {

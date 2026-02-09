@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:2:1-51:12
-INJECTED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:2:1-51:12
-INJECTED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:2:1-51:12
-INJECTED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:2:1-51:12
+ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:2:1-57:12
+INJECTED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:2:1-57:12
+INJECTED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:2:1-57:12
+INJECTED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:2:1-57:12
 MERGED from [androidx.databinding:viewbinding:9.0.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\15d415548b68f199fc2493172f397203\workspace\transformed\jetified-viewbinding-9.0.0\AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\3aad8cfea32ecab51577650e79aa6906\workspace\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\patel\.gradle\caches\9.1.0\transforms\8830d46d4b892a087f9d87b5542a0749\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
@@ -100,8 +100,8 @@ ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:12:5-64
 	android:name
 		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:12:19-61
 application
-ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:14:5-49:19
-INJECTED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:14:5-49:19
+ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:14:5-55:19
+INJECTED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:14:5-55:19
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\3aad8cfea32ecab51577650e79aa6906\workspace\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\patel\.gradle\caches\9.1.0\transforms\3aad8cfea32ecab51577650e79aa6906\workspace\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\patel\.gradle\caches\9.1.0\transforms\8830d46d4b892a087f9d87b5542a0749\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
@@ -168,28 +168,38 @@ activity#com.example.pushuplock.ui.AppSelectionActivity
 ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:34:9-61
 	android:name
 		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:34:19-58
-service#com.example.pushuplock.accessibility.AppBlockService
-ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:36:9-47:19
-	android:label
-		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:38:13-64
+service#com.example.pushuplock.service.PushUpService
+ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:36:9-40:58
+	android:enabled
+		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:38:13-35
 	android:exported
-		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:40:13-36
+		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:39:13-37
+	android:foregroundServiceType
+		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:40:13-55
+	android:name
+		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:37:13-50
+service#com.example.pushuplock.accessibility.AppBlockService
+ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:42:9-53:19
+	android:label
+		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:44:13-64
+	android:exported
+		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:46:13-36
 	android:permission
-		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:39:13-79
+		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:45:13-79
 	android:name
-		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:37:13-58
+		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:43:13-58
 intent-filter#action:name:android.accessibilityservice.AccessibilityService
-ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:41:13-43:29
+ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:47:13-49:29
 action#android.accessibilityservice.AccessibilityService
-ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:42:17-92
+ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:48:17-92
 	android:name
-		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:42:25-89
+		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:48:25-89
 meta-data#android.accessibilityservice
-ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:44:13-46:72
+ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:50:13-52:72
 	android:resource
-		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:46:17-69
+		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:52:17-69
 	android:name
-		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:45:17-60
+		ADDED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml:51:17-60
 uses-sdk
 INJECTED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Project\PushUpLock\app\src\main\AndroidManifest.xml

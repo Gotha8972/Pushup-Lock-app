@@ -34,6 +34,12 @@
         <activity android:name=".ui.AppSelectionActivity" />
 
         <service
+            android:name=".service.PushUpService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="specialUse" />
+
+        <service
             android:name=".accessibility.AppBlockService"
             android:label="@string/accessibility_service_label"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"

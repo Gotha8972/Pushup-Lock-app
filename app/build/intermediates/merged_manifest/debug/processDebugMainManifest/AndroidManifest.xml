@@ -50,6 +50,11 @@
         <activity android:name="com.example.pushuplock.ui.AppSelectionActivity" />
 
         <service
+            android:name="com.example.pushuplock.service.PushUpService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="specialUse" />
+        <service
             android:name="com.example.pushuplock.accessibility.AppBlockService"
             android:exported="true"
             android:label="@string/accessibility_service_label"
