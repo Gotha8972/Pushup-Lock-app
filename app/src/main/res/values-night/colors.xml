@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Athletic Brand Palette (Dark) -->
+    <color name="brand_primary">#FF5B2E</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#3B170D</color>
+    <color name="brand_on_primary_container">#FFDAD1</color>
+    <color name="brand_secondary">#FAFAFA</color>
+
+    <!-- Hero Dark Workout Stage (Dark) -->
+    <color name="hero_surface">#161922</color>
+    <color name="hero_surface_elevated">#222735</color>
+    <color name="hero_stroke">#2E3446</color>
+    <color name="hero_text_primary">#FFFFFF</color>
+    <color name="hero_text_secondary">#A1A1AA</color>
+
+    <!-- Dark Neutral Surfaces -->
+    <color name="surface_background">#09090B</color>
+    <color name="surface_card">#14161D</color>
+    <color name="surface_subtle">#1F222C</color>
+    <color name="card_stroke">#272A36</color>
+
+    <!-- Typography (Dark) -->
+    <color name="text_primary">#FAFAFA</color>
+    <color name="text_secondary">#A1A1AA</color>
+    <color name="text_tertiary">#71717A</color>
+
+    <!-- Semantic Status Colors (Dark) -->
+    <color name="status_active_text">#34D399</color>
+    <color name="status_active_bg">#064E3B</color>
+    <color name="status_active_hero">#34D399</color>
+    <color name="status_locked_text">#F87171</color>
+    <color name="status_locked_bg">#7F1D1D</color>
+    <color name="status_locked_hero">#FF6B6B</color>
+    <color name="status_warning_text">#FBBF24</color>
+    <color name="status_warning_bg">#451A03</color>
+    <color name="status_warning_border">#92400E</color>
+    <color name="status_neutral_text">#A1A1AA</color>
+    <color name="status_neutral_bg">#1F222C</color>
+
+    <!-- Overlay (Dark) -->
+    <color name="overlay_scrim">#F0040406</color>
+</resources>

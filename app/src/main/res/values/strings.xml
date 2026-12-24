@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">PushUpLock</string>
-    <string name="accessibility_service_label">PushUpLock Blocker</string>
-    <string name="accessibility_service_description">Blocks distracting apps until you do pushups.</string>
+    <string name="monitor_notification_title">PushUp Lock — App blocking active</string>
+    <string name="monitor_notification_text">Monitoring foreground apps to enforce screen-time limits.</string>
+    <string name="monitor_action_open">Open PushUp Lock</string>
 </resources>

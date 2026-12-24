@@ -1,11 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
+    <!-- Core Athletic Brand Palette -->
+    <color name="brand_primary">#FF4D1C</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#FFF0EC</color>
+    <color name="brand_on_primary_container">#9A2506</color>
+    <color name="brand_secondary">#12141A</color>
+
+    <!-- Hero Dark Workout Stage -->
+    <color name="hero_surface">#12141A</color>
+    <color name="hero_surface_elevated">#1D212B</color>
+    <color name="hero_stroke">#2A303D</color>
+    <color name="hero_text_primary">#FFFFFF</color>
+    <color name="hero_text_secondary">#9CA3AF</color>
+
+    <!-- Light Neutral Surfaces -->
+    <color name="surface_background">#F4F5F7</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_subtle">#E9ECEF</color>
+    <color name="card_stroke">#E4E4E7</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#09090B</color>
+    <color name="text_secondary">#52525B</color>
+    <color name="text_tertiary">#71717A</color>
+
+    <!-- Semantic Status Colors -->
+    <color name="status_active_text">#059669</color>
+    <color name="status_active_bg">#D1FAE5</color>
+    <color name="status_active_hero">#34D399</color>
+    <color name="status_locked_text">#DC2626</color>
+    <color name="status_locked_bg">#FEE2E2</color>
+    <color name="status_locked_hero">#FF6B6B</color>
+    <color name="status_warning_text">#B45309</color>
+    <color name="status_warning_bg">#FEF3C7</color>
+    <color name="status_warning_border">#FDE68A</color>
+    <color name="status_neutral_text">#52525B</color>
+    <color name="status_neutral_bg">#E4E4E7</color>
+
+    <!-- Overlay & Launcher Essentials -->
+    <color name="overlay_scrim">#EB09090B</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="overlay_background">#D9000000</color>
 </resources>
